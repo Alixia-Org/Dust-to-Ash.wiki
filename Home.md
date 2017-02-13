@@ -4,4 +4,5 @@
 
 * Information about this game.
 * Information about its development.
-* And ideas to be added to the game.
+* Ideas to be added to the game.
+* Probably a lot more. :P
