@@ -1,8 +1,7 @@
-# Welcome to the Dust-to-Ash wiki!
+# **_WIP_**
 
-### This wiki will contain...
+# Dust to Ash...
 
-* Information about this game.
-* Information about its development.
-* Ideas to be added to the game.
-* Probably a lot more. :P
+> A team of workers is sent to colonize a remote island against their will. The island is full of unknown wildlife and terrain.
+
+##### **Ash to Dust** is a packed game about a team of workers sent to colonize an untouched island. The island
