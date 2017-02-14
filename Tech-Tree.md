@@ -5,7 +5,7 @@ Do not be surprised if you frequently see things get deleted, or relocated.
 ## List of tech, and what it does
 ### Basic Tech
 
-* Construction
+* Construction 1
 #### You learn that putting two sticks together with some tape creates a long stick, for use in be-
 > MOVING ON
 
