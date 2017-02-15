@@ -2,13 +2,14 @@
 
 Here is a simple list of features that we plan to add to the game.
 
-1. **Basic Gameplay** - This includes the ability to place buildings down and the ability to command workers. 
+1. **Basic Gameplay** - This includes the ability to place buildings down and the ability to command workers. The game is a side scroller that scrolls following your mouse in the area that you have unlocked. The higher your town's level, the farther you can build, and thus, the more you can see. 
 2. **Fighting Mechanics** - Fighting will be available once you have someone(s) or something(s) that can fight.
    1. Fighting uses *Squads* in turn based attacking system. Suqads are groups of warriors that will attack an enemy combatant or an enemy squad. Ultimately, a squad is a group of fighters, which can be assigned to different areas and can be told to attack opponents when it is the player's turn.
    2. The turn based fighting system works with squads assigned to different areas where the player can click on a squad and then click on the enemy they want it to attack. The squad will then do it's set amount of damage (depending on its level) to the specified enemy or enemy squad, then it will be the enemy's turn to attack. 
-3. **Leveling Up** - This will cover all leveling up. Here are the current planned implementations of leveling up.
+3. **Leveling Up** - We plan to apply leveling up to many different aspects of the game. Here are the planned implementations as of now.
    * **Town Leveling** - Your town will have a level that will increase depending on what you do. Quests and other accomplishments will help your town level up, and leveling up will unlock new things for your town.
    * **Mob Leveling** - The mobs in the environment will have their own individual levels showing how powerful they are and what they are capable of. Defeating a higher level mob will give your town and fighters more experience and taming a higher level mob will allow you to do more with it. Tamed mobs or other mobs that work with your town will level up as they accomplish more, just like your town.
    * **Fighter Leveling** - Suqads of fighters will be able to level up and become stronger. Each success in a fight and each successful fight will contribute to the fighters' levels.
    * **Building Leveling** - Buildings created by the player (as in useable houses such as a carpenter's hut or a blacksmith's forge) will be subject to a leveling system allowing them to gain more abilities and efficiency. For example, a higher level blacksmith's forge might allow for certain crafts to be constructed, that wouldn't be available in a lower level forge. The higher level forge will also cost less per item crafted and be quicker.
    * **Exploration Leveling System** - The Exploration System in the game will have leveling available to different parts of it. Doing simple things in exploration mode (loot an area or finds some items) will level up whatever category it falls under. (Looting a chest, for example, might give your exploration vehicle more experience or increase your chance at finding better loot.)
+4. **Storyline** - We plan on adding a complete story line aspect of the game. It will include bosses and be initiated when certain events happen in your town. It will also walk you through the game.
