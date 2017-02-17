@@ -25,3 +25,4 @@ Do not be surprised if you frequently see things get deleted, or relocated.
 #### Your basic workers are not that efficient at killing a giant dragons attacking your mineshafts. Buy some dudes with guns.
 ***
 ###Semi-Advanced Tech
+* Drilling 
