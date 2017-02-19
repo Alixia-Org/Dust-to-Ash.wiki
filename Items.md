@@ -28,3 +28,6 @@ Items are a major part of Dust To Ash. They are somewhat self explanatory, but f
 25. [M16](https://github.com/Alixia-Org/Dust-to-Ash/wiki/M16)
 26. [Musket](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Musket)
 27. [Oxygen Tank](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Oxygen Tank)
+28. [Seeds](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Seeds)
+29. [Fuel Tank](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Fuel Tank)
+30. [Servo Motors](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Servo Motors)
