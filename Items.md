@@ -1,17 +1,6 @@
-# Items
+Items are a major part of Dust To Ash. They are somewhat self explanatory, but for a small summary, they are unique things you can collect that have their own purposes, uses, benefits, and downsides. Here is a numbered list of all the items (their number being their id):
 
-###### Items are a large part of DoA. They come in all sorts of forms with special abilities and functions.
-
-## Special Items
-
-###### There are many types of items in DoA, and some of them have special functions, abilities, or uses, (these are called special items, for obvious reasons). 
-
-###### Some special items include those that are stored as a count, such as:
-
-* Wood
-* Stone
-* Iron
-
-###### These items can not be put in an inventory of any kind. You can hold an infinite amount of them and they can't be dropped or placed anywhere. These are basic items that you start the game with. The counts on these items work similar to the amount of money you have. (As a matter of fact, they are practically just like the currency.) They get used up when you create structures and sometimes when you forge normal items. 
-
-## Normal Items
+1. [Wood](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Wood)
+2. [Stone](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Stone)
+3. [Iron](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Iron)
+4. [Iron Ore](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Iron Ore)
