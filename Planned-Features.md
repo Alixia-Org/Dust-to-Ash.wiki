@@ -15,3 +15,5 @@ Here is a simple list of features that we plan to add to the game.
 4. **Storyline** - We plan on adding a complete story line aspect of the game. It will include bosses and be initiated when certain events happen in your town. It will also walk you through the game.
 5. **Upgrades** - Towns will have the ability to research things and upgrade things. The [Tech Tree](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Tech-Tree), for example, is the path that the player can take when upgrading technology.
 6. **Items** - We plan on adding items that the player can collect. Items are each unique and add their own functionality to the game. Some items will be required for certain tasks, some may give the player and their town bonuses and add to their stats, and others may unlock more of the game.
+7. **Minor Features** - This is a list of some minor features and things that we plan to add. These can range from the storyline to the graphics of the game and anything else in between.
+   * 
