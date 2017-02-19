@@ -62,3 +62,7 @@
 * [Python?](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Python?)
 * [Walking Shark](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Walking Shark)
 * [Fish](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Fish)
+* [Professional Microphone](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Professional Microphone)
+* [Fox](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Fox)
+* [Giant Starfish](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Giant Starfish)
+* [Flying Tree](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Flying Tree)
