@@ -1,6 +1,18 @@
 Items are a major part of Dust To Ash. They are somewhat self explanatory, but for a small summary, they are unique things you can collect that have their own purposes, uses, benefits, and downsides. Here is a numbered list of all the items (their number being their id):
 
+0. [Music Box](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Music Box)
 1. [Wood](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Wood)
 2. [Stone](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Stone)
 3. [Iron](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Iron)
 4. [Iron Ore](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Iron Ore)
+5. [Steel](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Steel)
+6. [Steel Rod](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Steel Rod)
+7. [Paper](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Paper)
+8. [Log](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Log)
+9. [Human Skull](https://github.com/Alixia-Org/Dust-to-Ash/wiki/)
+10. [Tree Sapling](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Tree Sapling)
+11. [Shell](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Shell)
+12. [Berry](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Berry)
+13. [Fire Shoes](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Fire Shoes)
+14. [Gear](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Gear)
+15. [Soul](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Soul)
