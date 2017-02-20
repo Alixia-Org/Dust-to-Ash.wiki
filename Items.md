@@ -46,3 +46,4 @@ Items are a major part of Dust To Ash. They are somewhat self explanatory, but f
 43. [Sword of Death](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Sword of Death)
 44. [Sword of Life](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Sword of Life)
 45. [Phone](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Phone)
+46. [Phone Battery](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Phone Battery)
