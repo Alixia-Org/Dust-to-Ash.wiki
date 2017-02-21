@@ -10,7 +10,7 @@ Do not be surprised if you frequently see things get deleted, or relocated.
 > MOVING ON
 
 * Drilling 1
-#### Basic as it gets, you get access to the shallow caves, giving you some extra resources.
+#### Basic as it gets, you are able to find shallow caves, giving you some extra resources.
 
 * Social Etiquette 1
 #### You can do things without pissing your population off.
