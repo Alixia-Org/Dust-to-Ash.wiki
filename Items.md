@@ -1,6 +1,6 @@
 Items are a major part of Dust To Ash. They are somewhat self explanatory, but for a small summary, they are unique things you can collect that have their own purposes, uses, benefits, and downsides. Here is a numbered list of all the items (their number being their id):
 
-0. [[**_Music Box_**|Music Box]]
+0. _**[[Music Box]]**_
 1. [[Wood]]
 2. [[Stone]]
 3. [[Iron]]
