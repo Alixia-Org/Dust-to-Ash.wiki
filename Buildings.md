@@ -40,8 +40,8 @@ There is a large variety of buildings that the player can make (and possibly fin
    * [Park]
    * Hell Buildings:
       * [Colosseum]
-      * [Colloquializm](https://github.com/Alixia-Org/Dust-to-Ash/wiki/
-      * [Hell Shed](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Hell Shed)
-      * [Hell Altar](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Hell Altar)
-      * [Hell Park](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Hell Park)
-   * [Clipboard Factory](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Clipboard Factory)
+      * [Colloquializm]
+      * [Hell Shed]
+      * [Hell Altar]
+      * [Hell Park]
+   * [Clipboard Factory]
