@@ -29,18 +29,18 @@ There is a large variety of buildings that the player can make (and possibly fin
       * [[Air Temple]]
       * [[Fire Altar]]
       * [[Earth Altar]]
-      * [Water Altar](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Water Altar)
-      * [Air Altar](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Air Altar)
+      * [Water Altar]
+      * [Air Altar]
    * Cloud Buildings:
-      * [Cloud House](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Cloud House)
-      * [Cloud Mansion](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Cloud Mansion)
-      * [Cloud Factory](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Cloud Factory)
-      * [Cloud Council](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Cloud Council)
-   * [Vineyard](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Vineyard)
-   * [Park](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Park)
+      * [Cloud House]
+      * [Cloud Mansion]
+      * [Cloud Factory]
+      * [Cloud Council]
+   * [Vineyard]
+   * [Park]
    * Hell Buildings:
-      * [Colosseum](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Colosseum)
-      * [Colloquializm](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Colloquializm)
+      * [Colosseum]
+      * [Colloquializm](https://github.com/Alixia-Org/Dust-to-Ash/wiki/
       * [Hell Shed](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Hell Shed)
       * [Hell Altar](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Hell Altar)
       * [Hell Park](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Hell Park)
