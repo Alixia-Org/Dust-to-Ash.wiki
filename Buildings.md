@@ -1,16 +1,16 @@
 There is a large variety of buildings that the player can make (and possibly find). These include:
 
 * **Basic Buildings** - These are buildings that the player can build and use in their town. Each building has special properties or abilities.
-   * [Hut](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Hut)
-   * [House](https://github.com/Alixia-Org/Dust-to-Ash/wiki/House)
-   * [Carpentry](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Carpentry)
-   * [Lumbermill](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Lumbermill)
-   * [Quarry](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Quarry)
-   * [Townhall](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Townhall)
-   * [Theater](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Theater)
-   * [Storage](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Storage)
-   * [Vault](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Vault)
-   * [Blacksmith's](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Blacksmith's)
+   * [[Hut|Hut]]
+   * [[House|House]]
+   * [[Carpentry|Carpentry]]
+   * [[Lumbermill|Lumbermill]]
+   * [[Quarry|Quarry]]
+   * [[Town-Hall|Town-Hall]]
+   * [[Theater|Theater]]
+   * [[Storage|Storage]]
+   * [[Vault|Vault]]
+   * [[Blacksmith's|Blacksmith's]]
    * [Weaponry](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Weaponry)
    * [Hospital](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Hospital)
    * [Laboratory (Research Facility)](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Laboratory)
