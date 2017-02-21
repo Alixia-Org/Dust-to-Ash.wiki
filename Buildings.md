@@ -16,19 +16,19 @@ There is a large variety of buildings that the player can make (and possibly fin
    * [[Laboratory (Reasearch Facility)|Laboratory]]
    * [[Drill|Drill]]
    * [[Elevator|Elevator]]
-   * [[Wall|Wall]
+   * [[Wall|Wall]]
    * [[Tower|Tower]]
    * [[Barracks|Barracks]]
    * [[Market|Market]]
    * [[Radio Tower|Radio Tower]]
 * **Special Buildings** - These are buildings that don't function normally. They might have special properties or special abilities.
    * Elemental Buildings:
-      * [Fire Temple](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Fire Temple)
-      * [Earth Temple](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Earth Temple)
-      * [Water Temple](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Water Temple)
-      * [Air Temple](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Air Temple)
-      * [Fire Altar](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Fire Altar)
-      * [Earth Altar](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Earth Altar)
+      * [[Fire Temple|Fire Temple]]
+      * [[Earth Temple|Earth Temple]]
+      * [[Water Temple|Water Temple]]
+      * [[Air Temple|Air Temple]]
+      * [[Fire Altar|Fire Altar]]
+      * [[Earth Altar]]
       * [Water Altar](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Water Altar)
       * [Air Altar](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Air Altar)
    * Cloud Buildings:
