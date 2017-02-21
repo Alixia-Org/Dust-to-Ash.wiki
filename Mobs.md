@@ -1,68 +1,60 @@
 **Dust to Ash** features a wide variety of mobs. Here's a list of them:
 
 
-* [Bunny](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Bunny)
-* [Giant Bear](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Giant Bear)
-* [Lion](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Lion)
-* [Cow](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Cow)
-* [Horse](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Horse)
-* [Monkey](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Monkey)
-* [Rock](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Rock)
-* [Aligator](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Aligator)
-* [Swan](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Swan)
-* [Mouse](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Mouse)
-* [Snake](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Snake)
-* [Shadow Creature](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Shadow Creature)
-* [Octocat](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Octocat)
-* [Dragon](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Dragon)
-* [Flying Octopus](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Flying Octopus)
-* [Flying Squid](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Flying Squid)
-* [Flying Socket (Shockingly Powerful)](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Flying Socket)
-* [Flying Carpet](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Flying Carpet)
-* [Hydra](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Hydra)
-* [Flying Nerd](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Flying Nerd)
-* [Kraken](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Kraken)
-* [Spool of String](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Spool of String)
-* [Goblin](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Goblin)
-* [Santa](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Santa)
-* [Demented Clipboard](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Demented Clipboard)
-* [Scented Perfume Cloud](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Scented Perfume Cloud)
-
-***
-
-> ADD SOME ACTUAL ANIMALS ZEALE!?!?!
-
-* [Phoenix](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Phoenix)
-* [Venus Fly Trap](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Venus Fly Trap)
-
-##### Zeale: Don't worry. It has legs...
-
-* [Demented Townsman](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Demented Townsman)
-* [Hoe Boe Joe](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Hoe Boe Joe)
-* [Penguin](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Penguin)
-* [Dilophosaurus Rex](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Dilophosaurus)
-* [T-Rex](https://github.com/Alixia-Org/Dust-to-Ash/wiki/T-Rex)
-* [Wolf](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Wolf)
-* [Dogeo](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Dogeo)
-* [Worm](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Worm)
-* [Duck](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Duck)
-* [Leopard Seal](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Leopard Seal)
-* [Gardener Snake](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Gardener Snake)
-* [Giant Snake](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Giant Snake)
-* [Clump of Dirt](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Clump of Dirt)
-* [Possessed Jar](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Possesed Jar)
-* [Possessed Bunny](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Possessed Bunny)
-* [Bunnx](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Bunnx)
-* [Rabbit](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Rabbit)
-* [Turtle](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Turtle)
-* [Mermaid](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Mermaid)
-* [Harpy](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Harpy)
-* [Griffin](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Griffin)
-* [Pegasus](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Pegasus)
-* [Python?](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Python?)
-* [Walking Shark](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Walking Shark)
-* [Fish](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Fish)
-* [Professional Microphone](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Professional Microphone)
-* [Fox](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Fox)
-* [Giant Starfish](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Giant Starfish)
-* [Flying Tree](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Flying Tree)
+1. [[Bunny]]
+2. [[Giant Bear]]
+3. [[Lion]]
+4. [[Cow]]
+5. [[Horse]]
+6. [[Monkey]]
+7. [[Rock]]
+8. [[Aligator]]
+8. [[Swan]]
+9. [[Mouse]]
+10. [[Snake]]
+11. [[Shadow Creature]]
+12. [[Octocat]]
+13. [[Dragon]]
+14. [[Flying Octopus]]
+15. [[Flying Squid]]
+16. [[Flying Socket (Shockingly Powerful)]]
+17. [[Flying Carpet]]
+18. [[Hydra]]
+19. [[Flying Nerd]]
+20. [[Kraken]]
+21. [[Spool of String]]
+22. [[Goblin]]
+23. [[Santa]]
+24. [[Demented Clipboard]]
+25. [[Scented Perfume Cloud]]
+26. [[Phoenix]]
+27. [[Venus Fly Trap]]
+28. [[Demented Townsman]]
+29. [[Hoe Boe Joe]]
+30. [[Penguin]]
+31. [[Dilophosaurus Rex]]
+32. [[T-Rex]]
+33. [[Wolf]]
+34. [[Dogeo]]
+35. [[Worm]]
+36. [[Duck]]
+37. [[Leopard Seal]]
+38. [[Gardener Snake]]
+39. [[Giant Snake]]
+40. [[Clump of Dirt]]
+41. [[Possessed Jar]]
+42. [[Possessed Bunny]]
+43. [[Bunnx]]
+44. [[Rabbit]]
+45. [[Turtle]]
+46. [[Mermaid]]
+47. [[Harpy]]
+48. [[Griffin]]
+49. [[Pegasus]]
+50. [[Python?]]
+51. [[Walking Shark]]
+52. [[Fish]]
+53. [[Professional Microphone]]
+54. [[Fox]]
+55. [[Giant Starfish]]
+56. [[Flying Tree]]
