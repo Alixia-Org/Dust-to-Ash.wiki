@@ -11,16 +11,16 @@ There is a large variety of buildings that the player can make (and possibly fin
    * [[Storage|Storage]]
    * [[Vault|Vault]]
    * [[Blacksmith's|Blacksmith's]]
-   * [Weaponry](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Weaponry)
-   * [Hospital](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Hospital)
-   * [Laboratory (Research Facility)](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Laboratory)
-   * [Drill](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Drill)
-   * [Elevator](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Elevator)
-   * [Wall](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Wall)
-   * [Tower](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Tower)
-   * [Barracks](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Barracks)
-   * [Market](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Market)
-   * [Radio Tower](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Radio Tower)
+   * [[Weaponry|Weaponry]]
+   * [[Hospital|Hospital]]
+   * [[Laboratory (Reasearch Facility)|Laboratory]]
+   * [[Drill|Drill]]
+   * [[Elevator|Elevator]]
+   * [[Wall|Wall]
+   * [[Tower|Tower]]
+   * [[Barracks|Barracks]]
+   * [[Market|Market]]
+   * [[Radio Tower|Radio Tower]]
 * **Special Buildings** - These are buildings that don't function normally. They might have special properties or special abilities.
    * Elemental Buildings:
       * [Fire Temple](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Fire Temple)
