@@ -58,3 +58,4 @@ Items are a major part of Dust To Ash. They are somewhat self explanatory, but f
 56. [[Internet Cable]]
 57. [[Computer Screen]]
 58. [[TV]]
+59. [[Exploration Orb]]
