@@ -1,49 +1,49 @@
 Items are a major part of Dust To Ash. They are somewhat self explanatory, but for a small summary, they are unique things you can collect that have their own purposes, uses, benefits, and downsides. Here is a numbered list of all the items (their number being their id):
 
-0. [**_Music Box_**](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Music Box)
-1. [Wood](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Wood)
-2. [Stone](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Stone)
-3. [Iron](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Iron)
-4. [Iron Ore](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Iron Ore)
-5. [Steel](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Steel)
-6. [Steel Rod](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Steel Rod)
-7. [Paper](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Paper)
-8. [Log](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Log)
-9. [Human Skull](https://github.com/Alixia-Org/Dust-to-Ash/wiki/)
-10. [Tree Sapling](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Tree Sapling)
-11. [Shell](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Shell)
-12. [Berry](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Berry)
-13. [Fire Shoes](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Fire Shoes)
-14. [Gear](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Gear)
-15. [Soul](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Soul)
-16. [Bronze](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Bronze)
-17. [Sign](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Sign)
-18. [WiFi Receiver](https://github.com/Alixia-Org/Dust-to-Ash/wiki/WiFi Receiver)
-19. [Beacon](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Beacon)
-20. [Chipset](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Chipset)
-21. [War Head](https://github.com/Alixia-Org/Dust-to-Ash/wiki/War Head)
-22. [Tire](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Tire)
-23. [Silicon](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Silicon)
-24. [Rubber](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Rubber)
-25. [M16](https://github.com/Alixia-Org/Dust-to-Ash/wiki/M16)
-26. [Musket](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Musket)
-27. [Oxygen Tank](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Oxygen Tank)
-28. [Seeds](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Seeds)
-29. [Fuel Tank](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Fuel Tank)
-30. [Servo Motors](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Servo Motors)
-31. [Water Bottle](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Water Bottle)
-32. [Plaster](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Plaster)
-33. [Cobblestone](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Cobblestone)
-34. [Cement](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Cement)
-35. [Copper Wire](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Copper Wire)
-36. [Gold Wire](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Gold Wire)
-37. [Insulated Copper Wire](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Insulated Copper Wire)
-38. [Insulated Gold Wire](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Insulated Gold Wire)
-39. [Feather](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Feather)
-40. [Torch](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Torch)
-41. [Lightbulb](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Lightbulb)
-42. [Sword of Night](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Sword of Night)
-43. [Sword of Death](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Sword of Death)
-44. [Sword of Life](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Sword of Life)
-45. [Phone](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Phone)
-46. [Phone Battery](https://github.com/Alixia-Org/Dust-to-Ash/wiki/Phone Battery)
+0. [[**_Music Box_**|Music Box]]
+1. [[Wood]]
+2. [[Stone]]
+3. [[Iron]]
+4. [[Iron Ore]]
+5. [[Steel]]
+6. [[Steel Rod]]
+7. [[Paper]]
+8. [[Log]]
+9. [[Human Skull]]
+10. [[Tree Sapling]]
+11. [[Shell]]
+12. [[Berry]]
+13. [[Fire Shoes]]
+14. [[Gear]]
+15. [[Soul]]
+16. [[Bronze]]
+17. [[Sign]]
+18. [[WiFi Receiver]]
+19. [[Beacon]]
+20. [[Chipset]]
+21. [[War Head]]
+22. [[Tire]]
+23. [[Silicon]]
+24. [[Rubber]]
+25. [[M16]]
+26. [[Musket]]
+27. [[Oxygen Tank]]
+28. [[Seeds]]
+29. [[Fuel Tank]]
+30. [[Servo Motors]]
+31. [[Water Bottle]]
+32. [[Plaster]]
+33. [[Cobblestone]]
+34. [[Cement]]
+35. [[Copper Wire]]
+36. [[Gold Wire]]
+37. [[Insulated Copper Wire]]
+38. [[Insulated Gold Wire]]
+39. [[Feather]]
+40. [[Torch]]
+41. [[Lightbulb]]
+42. [[Sword of Night]]
+43. [[Sword of Death]]
+44. [[Sword of Life]]
+45. [[Phone]]
+46. [[Phone Battery]]
