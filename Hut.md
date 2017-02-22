@@ -15,6 +15,6 @@ A **Hut** is a small building with no special properties. It houses most people 
 
 ***
 
-### Special Properties
+### More Info
 
 The player finds a hut premade for them the day after arrival on the island. This hut is the starting-place of their town.
