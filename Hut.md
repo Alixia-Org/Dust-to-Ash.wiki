@@ -6,12 +6,17 @@ A **Hut** is a small building with no special properties. It houses most people 
 
 ### Statistics
 
-* **[[Presets|Building Presets]]**: NONE
-* **[[Required Resources|Building Requirements]]**:
-   1. 25 Wood
-* **[[Building Health]]**: 50 HP
-* **[[Space|Housing Size]]**: 1 Person
-* **[[Physical Size]]**: 2x2 Tiles
+* **Building Presets**: NONE
+* **Health**: 50 HP
+* **Space**: 1 Person
+* **Physical Size**: 2x2 Tiles
+
+***
+
+### Building
+
+* Method 1
+   * 25 [[Wood]]
 
 ***
 
