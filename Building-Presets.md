@@ -1,0 +1,1 @@
+Building Presets are special requirements that must be met for the player to be able to build a certain building. Presets can range from events being completed to a requirement of 
